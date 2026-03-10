@@ -23,5 +23,5 @@ You can help me and the whole Nextcloud/Self-Hosting community in refining the c
 There's no "format" in which you need to make pull requests but if possible, just make sure to put them in folders where they belong to.
 
 ## License
-### TLDR: The Unlicense
+### TLDR: A slightly modified version of The Unlicense which prevents commertial use unless requested a seperate license from me. (To prevent big corporations from stealing our work)
 I hate open source licenses which lock your contributers in with the same license you have (eg. GPvL, LGPL, etc.) so I decided to use Unlicense License which doesn't do that.
