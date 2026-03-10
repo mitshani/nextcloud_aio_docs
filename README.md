@@ -6,3 +6,18 @@ Those are Official Docs of Nextcloud AIO would help you host Nextcloud NOT VERY 
 NOTE: Those are only the docs and DO NOT include any files that's not markdown as we want to keep this less complex.
 
 ### Please give it a star if this helps you or you like it!
+
+
+## Future Ideas
+### NOTE: It is not guaranteed but I might add those in future.
+- [] REMOVE all the BS from it
+- [] Make a clear guide to self host Nextcloud AIO for a beginner
+- [] Make seperate guides for people having reverse proxies and people who want to use the built in one
+- [] Possibly a seperate guide for Windows
+- [] Guides using [Playit](https://playit.gg/) (It's a nearly free and awesome open-source tunneling service)
+- [] Continue updating this repo forever
+
+## Contributing
+
+You can help me and the whole Nextcloud/Self-Hosting community in refining the current docs, helping add the ideas, etc.
+There's no "format" in which you need to make pull requests but if possible, just make sure to put them in folders where they belong to.
