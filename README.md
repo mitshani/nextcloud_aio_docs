@@ -10,12 +10,12 @@ NOTE: Those are only the docs and DO NOT include any files that's not markdown a
 
 ## Future Ideas
 ### NOTE: It is not guaranteed but I might add those in future.
-- [] REMOVE all the BS from it
-- [] Make a clear guide to self host Nextcloud AIO for a beginner
-- [] Make seperate guides for people having reverse proxies and people who want to use the built in one
-- [] Possibly a seperate guide for Windows
-- [] Guides using [Playit](https://playit.gg/) (It's a nearly free and awesome open-source tunneling service)
-- [] Continue updating this repo forever
+- [ ] REMOVE all the BS from it
+- [ ] Make a clear guide to self host Nextcloud AIO for a beginner
+- [ ] Make seperate guides for people having reverse proxies and people who want to use the built in one
+- [ ] Possibly a seperate guide for Windows
+- [ ] Guides using [Playit](https://playit.gg/) (It's a nearly free and awesome open-source tunneling service)
+- [ ] Continue updating this repo forever
 
 ## Contributing
 
