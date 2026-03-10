@@ -21,3 +21,6 @@ NOTE: Those are only the docs and DO NOT include any files that's not markdown a
 
 You can help me and the whole Nextcloud/Self-Hosting community in refining the current docs, helping add the ideas, etc.
 There's no "format" in which you need to make pull requests but if possible, just make sure to put them in folders where they belong to.
+
+## License
+I hate open source licenses which lock your contributers in with the same license you have 
